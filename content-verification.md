@@ -5,7 +5,7 @@ Last checked: July 18, 2026.
 ## Scope
 
 - Affiliations and short biographies were checked against each organizer's or speaker's current academic/institutional webpage.
-- Talk titles on the webpage are reproduced verbatim from the submitted CDC 2026 workshop proposal.
+- Most talk titles on the webpage are reproduced verbatim from the submitted CDC 2026 workshop proposal. Jingfeng Wu's title was updated by the organizer on December 2, 2026.
 - A public web search was also performed for independently posted versions of the talks. Several titles have public corroboration; several appear to be workshop-specific or working titles and should be confirmed directly with the speaker before the final program is published.
 
 ## Organizers and speakers
@@ -27,13 +27,13 @@ Last checked: July 18, 2026.
 ### Independently corroborated publicly
 
 - Yuejie Chi: *On the Learning Dynamics of RLVR at the Edge of Competence*.
-- Jingfeng Wu: *Towards a Less Conservative Theory of Machine Learning: Unstable Optimization and Implicit Regularization*.
 - Carmen Amo Alonso: *Controllable AI: Artificial Intelligence Meets Control Theory* (public event pages use lowercase “meets”; wording is otherwise the same).
 - Max Simchowitz: *A Mathematical Basis for Moravec’s Paradox, and Some Open Problems*.
 - Elad Hazan: *Provably Efficient Learning in Nonlinear Dynamical Systems via Spectral Transformers*.
 
 ### Confirm directly with the speaker
 
+- Jingfeng Wu: *Instance-wise risk comparisons in linear regression: dominance and admissibility* was provided by the organizer on December 2, 2026; speaker confirmation has not been recorded here.
 - Meisam Razaviyayn: the proposal says *From Theory to Throughput: Unifying Architectures and Scaling Deep Memory via Online Optimization*. A public ICLR workshop listing uses *From Theory to Throughput: Unifying Architectures and Scaling Deep Memory* without the final phrase.
 - Jiawei Zhang: *Optimization for Efficient Training and Inference* appears to be a workshop-specific title; no independent public listing was located.
 - Kaiqing Zhang: the proposal says *Towards Understanding and Post-training LLMs as Decision-Making Agents: A Regret-based Approach*. His current ICML 2026 paper is titled *Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach*.
