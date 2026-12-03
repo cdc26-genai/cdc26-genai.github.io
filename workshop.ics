@@ -16,7 +16,7 @@ BEGIN:VEVENT
 UID:cdc26-genai-control-workshop-20261214@example.org
 DTSTAMP:20261201T215713Z
 DTSTART;TZID=Pacific/Honolulu:20261214T083000
-DTEND;TZID=Pacific/Honolulu:20261214T172500
+DTEND;TZID=Pacific/Honolulu:20261214T173000
 SUMMARY:Generative AI Meets Control and Optimization: Theory, Algorithms, and Systems
 DESCRIPTION:Full-day workshop at IEEE CDC 2026 in Honolulu. See the workshop website for the speaker schedule.
 STATUS:TENTATIVE
