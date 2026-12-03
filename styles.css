@@ -139,7 +139,7 @@ img { display: block; max-width: 100%; }
 .schedule-row .schedule-type { margin: 0 0 5px; color: var(--accent); font-size: .64rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .break-row { background: #f4f5f6; }
 .break-row h3 { font-family: var(--sans); font-size: .88rem; font-weight: 700; }
-.schedule-closing { border-bottom: 2px solid var(--navy); }
+.schedule-final { border-bottom: 2px solid var(--navy); }
 
 .conference-section { padding: 72px 0; color: var(--white); background: var(--navy); }
 .conference-inner { display: flex; justify-content: space-between; align-items: center; gap: 70px; }
